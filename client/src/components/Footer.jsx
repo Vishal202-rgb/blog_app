@@ -172,7 +172,7 @@ const Footer = () => {
       </div>
       <p className='py-4 text-center text-sm md:text-base text-gray-500/80'>
       <marquee behavior="" direction="right">
-         Copyright : 2025 © || Yogesh & Vishal
+         Copyright : 2025 © Vishal 
       </marquee>
        
       </p>
